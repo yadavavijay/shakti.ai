@@ -2,6 +2,7 @@
 PostgreSQL Database Configuration for SHAKTI-AI Wishes Vault
 """
 
+
 import os
 import psycopg2
 from psycopg2.extras import RealDictCursor
@@ -22,6 +23,7 @@ DB_CONFIG = {
     'password': os.getenv('DB_PASSWORD', 'password'),
     'port': os.getenv('DB_PORT', '5432')
 }
+
 
 class WishesDatabase:
     def __init__(self):

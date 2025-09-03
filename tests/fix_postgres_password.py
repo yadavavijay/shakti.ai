@@ -9,6 +9,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+
 def test_password(password):
     """Test a password with PostgreSQL."""
     try:
